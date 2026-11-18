@@ -812,114 +812,227 @@ html,body{height:100%;overflow:hidden;background:#fff;}
       <div class="bal-row">
         <div class="bal-col">
           <div class="bal-col-lbl">Utilizado</div>
-          <div class="bal-col-val sh">S/ 10,302.27</div>
+          <div class="bal-col-val sh">S/ 11,540.81</div>
         </div>
         <div class="bal-col" style="text-align:right;">
           <div class="bal-col-lbl">Disponible</div>
-          <div class="bal-col-val sh" style="color:var(--gd);">S/ 6,697.73</div>
+          <div class="bal-col-val sh" style="color:var(--gd);">S/ 5,459.19</div>
         </div>
       </div>
-      <div class="bal-bar"><div class="bal-bar-fill" style="width:61.38%"></div></div>
+      <div class="bal-bar"><div class="bal-bar-fill" style="width:67.9%"></div></div>
       <!-- Tabs -->
       <div class="tabs-row">
-        <div class="tab on" id="t1" onclick="swTab('m')">Últimos movimientos</div>
-        <div class="tab" id="t2" onclick="swTab('f')">Movimientos facturados</div>
+        <div class="tab on" id="t1" onclick="swTab('m')">No facturados</div>
+        <div class="tab" id="t2" onclick="swTab('f')">Facturados</div>
+        <div class="tab" id="t3" onclick="swTab('r')">Rechazados</div>
       </div>
       <!-- Movimientos -->
       <div id="pm" class="movs">
-        <div class="mov-periodo"><span>Proxima facturación</span><strong>20/09/2026</strong></div>
-        <div class="mov-dg">Martes 15 de septiembre</div>
-        <div class="mov-row" onclick="showT('PAGO MOBILE')">
-          <div class="mov-left"><div class="mov-desc">PAGO MOBILE</div></div>
-          <div class="mov-right"><div class="mov-amt g sh">S/ 750.00</div><div class="mov-chevron">›</div></div>
+        <div class="mov-periodo"><span>Próxima facturación</span><strong>19/11/2026</strong></div>
+        <div class="mov-dg">Sábado 14 de noviembre</div>
+        <div class="mov-row" onclick="showT('Repsol')">
+          <div class="mov-left"><div class="mov-desc">Repsol</div><div class="mov-sub">Monto total S/ 65.59 <span class="mov-sub-pencil">✏</span> Cuota 1/1</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 65.59</div><div class="mov-chevron">›</div></div>
         </div>
-        <div class="mov-dg">Domingo 06 de septiembre</div>
-        <div class="mov-row" onclick="showT('MP Comas')">
-          <div class="mov-left">
-            <div class="mov-desc">MP Comas</div>
-            <div class="mov-sub">Monto total S/ 112.90 <span class="mov-sub-pencil">✏</span> Cuota 1/1</div>
-          </div>
-          <div class="mov-right"><div class="mov-amt k">S/ 112.90</div><div class="mov-chevron">›</div></div>
+        <div class="mov-row" onclick="showT('Repsol')">
+          <div class="mov-left"><div class="mov-desc">Repsol</div><div class="mov-sub">Monto total S/ 106.69 <span class="mov-sub-pencil">✏</span> Cuota 1/1</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 106.69</div><div class="mov-chevron">›</div></div>
         </div>
-        <div class="mov-dg">Sábado 22 de agosto</div>
-        <div class="mov-row" onclick="showT('SEG SEGURA PACIFICO ESTABLECIMIENTO')">
-          <div class="mov-left">
-            <div class="mov-desc">SEG SEGURA PACIFICO ESTABLECIMIENTO</div>
-            <div class="mov-sub">Monto total S/ 14.99 <span class="mov-sub-pencil">✏</span> Cuota 1/1</div>
-          </div>
-          <div class="mov-right"><div class="mov-amt k">S/ 14.99</div><div class="mov-chevron">›</div></div>
+        <div class="mov-dg">Lunes 09 de noviembre</div>
+        <div class="mov-row" onclick="showT('Seg Tarjeta Protegida Pacificoestablecimiento')">
+          <div class="mov-left"><div class="mov-desc">Seg Tarjeta Protegida Pacificoestablecimiento</div><div class="mov-sub">Monto total S/ 14.90 <span class="mov-sub-pencil">✏</span> Cuota 1/1</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 14.90</div><div class="mov-chevron">›</div></div>
         </div>
-        <div class="mov-dg">Viernes 21 de agosto</div>
-        <div class="mov-row" onclick="showT('TT HUANCAYO')">
-          <div class="mov-left">
-            <div class="mov-desc">TT HUANCAYO</div>
-            <div class="mov-sub">Monto total S/ 94.90 <span class="mov-sub-pencil">✏</span> Cuota 1/1</div>
-          </div>
-          <div class="mov-right"><div class="mov-amt k">S/ 94.90</div><div class="mov-chevron">›</div></div>
+        <div class="mov-dg">Sábado 07 de noviembre</div>
+        <div class="mov-row" onclick="showT('Repsol')">
+          <div class="mov-left"><div class="mov-desc">Repsol</div><div class="mov-sub">Monto total S/ 62.44 <span class="mov-sub-pencil">✏</span> Cuota 1/1</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 62.44</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-row" onclick="showT('Sodimac')">
+          <div class="mov-left"><div class="mov-desc">Sodimac</div><div class="mov-sub">Monto total S/ 449.50 <span class="mov-sub-pencil">✏</span> Cuota 1/1</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 449.50</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-row" onclick="showT('CMR Falabella')">
+          <div class="mov-left"><div class="mov-desc">CMR Falabella</div></div>
+          <div class="mov-right"><div class="mov-amt g sh">-S/ 5,445.37</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-row" onclick="showT('CMR Falabella')">
+          <div class="mov-left"><div class="mov-desc">CMR Falabella</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 0.25</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-dg">Miércoles 04 de noviembre</div>
+        <div class="mov-row" onclick="showT('Falabella')">
+          <div class="mov-left"><div class="mov-desc">Falabella</div><div class="mov-sub">Monto total S/ 358.90 <span class="mov-sub-pencil">✏</span> Cuota 1/1</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 358.90</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-dg">Lunes 02 de noviembre</div>
+        <div class="mov-row" onclick="showT('Repsol')">
+          <div class="mov-left"><div class="mov-desc">Repsol</div><div class="mov-sub">Monto total S/ 57.03 <span class="mov-sub-pencil">✏</span> Cuota 1/1</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 57.03</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-dg">Viernes 30 de octubre</div>
+        <div class="mov-row" onclick="showT('Repsol')">
+          <div class="mov-left"><div class="mov-desc">Repsol</div><div class="mov-sub">Monto total S/ 61.95 <span class="mov-sub-pencil">✏</span> Cuota 1/1</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 61.95</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-dg">Martes 27 de octubre</div>
+        <div class="mov-row" onclick="showT('Mall Plaza Perú')">
+          <div class="mov-left"><div class="mov-desc">Mall Plaza Perú</div><div class="mov-sub">Monto total S/ 15.80 <span class="mov-sub-pencil">✏</span> Cuota 1/1</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 15.80</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-row" onclick="showT('Mall Plaza Perú')">
+          <div class="mov-left"><div class="mov-desc">Mall Plaza Perú</div><div class="mov-sub">Monto total S/ 27.90 <span class="mov-sub-pencil">✏</span> Cuota 1/1</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 27.90</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-row" onclick="showT('Mall Plaza Perú')">
+          <div class="mov-left"><div class="mov-desc">Mall Plaza Perú</div><div class="mov-sub">Monto total S/ 616.80 <span class="mov-sub-pencil">✏</span> Cuota 1/1</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 616.80</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-dg">Sábado 24 de octubre</div>
+        <div class="mov-row" onclick="showT('Sodimac')">
+          <div class="mov-left"><div class="mov-desc">Sodimac</div><div class="mov-sub">Monto total S/ 230.60 <span class="mov-sub-pencil">✏</span> Cuota 1/1</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 230.60</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-row" onclick="showT('Sodimac')">
+          <div class="mov-left"><div class="mov-desc">Sodimac</div><div class="mov-sub">Monto total S/ 87.70 <span class="mov-sub-pencil">✏</span> Cuota 1/1</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 87.70</div><div class="mov-chevron">›</div></div>
         </div>
         <div class="mov-dg">Lunes 29 de junio</div>
-        <div class="mov-row" onclick="showT('EN CUOTAS BT SODIMAC HUANCAYO')">
-          <div class="mov-left">
-            <div class="mov-desc">EN CUOTAS BT SODIMAC HUANCAYO</div>
-            <div class="mov-sub">Monto total S/ 1,053.89 · Cuota 3/6</div>
-          </div>
+        <div class="mov-row" onclick="showT('Sodimac')">
+          <div class="mov-left"><div class="mov-desc">Sodimac</div><div class="mov-sub">Monto total S/ 175.64 <span class="mov-sub-pencil">✏</span> Cuota 5/6</div></div>
           <div class="mov-right"><div class="mov-amt k">S/ 175.64</div><div class="mov-chevron">›</div></div>
         </div>
         <div class="mov-dg">Miércoles 06 de mayo</div>
-        <div class="mov-row" onclick="showT('RAPICASH BANCA_INTERNET')">
-          <div class="mov-left">
-            <div class="mov-desc">RAPICASH BANCA_INTERNET CUOTA Mobile</div>
-            <div class="mov-sub">Monto total S/ 10,000.00 · Cuota 5/36</div>
-          </div>
+        <div class="mov-row" onclick="showT('CMR Falabella')">
+          <div class="mov-left"><div class="mov-desc">CMR Falabella</div><div class="mov-sub">Monto total S/ 480.00 <span class="mov-sub-pencil">✏</span> Cuota 7/36</div></div>
           <div class="mov-right"><div class="mov-amt k">S/ 480.00</div><div class="mov-chevron">›</div></div>
         </div>
         <div style="height:24px;"></div>
       </div>
       <div id="pf" class="movs" style="display:none;">
-        <div class="mov-periodo"><span>Último día de pago</span><strong>15/09/2026</strong></div>
-        <div class="mov-periodo"><span>Total facturado del mes</span><strong>S/ 750.00</strong></div>
-        <div class="mov-periodo"><span>Pago mínimo</span><strong>S/ 750.00</strong></div>
-        <div class="mov-dg">Domingo 19 de julio</div>
-        <div class="mov-row" onclick="showT('SEGURO DESGRAVAMEN TC')">
-          <div class="mov-left"><div class="mov-desc">SEGURO DESGRAVAMEN TC</div></div>
+        <div class="mov-periodo"><span>Pago total del mes</span><strong>S/ 5,445.37</strong></div>
+        <div class="mov-periodo" style="font-size:12px;color:var(--lt);">Periodo desde el 20/09 al 19/10</div>
+        <div class="mov-periodo"><span>Último día de pago</span><strong>15/11/2026</strong></div>
+        <div class="mov-periodo"><span>Pago mínimo</span><strong>S/ 868.53</strong></div>
+        <div class="mov-dg">Lunes 19 de octubre</div>
+        <div class="mov-row" onclick="showT('Seguro Desgravamen Tc')">
+          <div class="mov-left"><div class="mov-desc">Seguro Desgravamen Tc</div></div>
           <div class="mov-right"><div class="mov-amt k">S/ 13.90</div><div class="mov-chevron">›</div></div>
         </div>
-        <div class="mov-dg">Sábado 18 de julio</div>
-        <div class="mov-row" onclick="showT('SODIMAC PERU')">
-          <div class="mov-left"><div class="mov-desc">SODIMAC PERU</div></div>
-          <div class="mov-right"><div class="mov-amt k">S/ 23.84</div><div class="mov-chevron">›</div></div>
+        <div class="mov-dg">Sábado 17 de octubre</div>
+        <div class="mov-row" onclick="showT('Repsol')">
+          <div class="mov-left"><div class="mov-desc">Repsol</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 254.06</div><div class="mov-chevron">›</div></div>
         </div>
-        <div class="mov-dg">Jueves 02 de julio</div>
-        <div class="mov-row" onclick="showT('SODIMAC HUANCAYO')">
-          <div class="mov-left"><div class="mov-desc">SODIMAC HUANCAYO</div></div>
-          <div class="mov-right"><div class="mov-amt k">S/ 413.14</div><div class="mov-chevron">›</div></div>
+        <div class="mov-row" onclick="showT('Repsol')">
+          <div class="mov-left"><div class="mov-desc">Repsol</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 53.57</div><div class="mov-chevron">›</div></div>
         </div>
-        <div class="mov-dg">Miércoles 01 de julio</div>
-        <div class="mov-row" onclick="showT('SODIMAC PERU')">
-          <div class="mov-left"><div class="mov-desc">SODIMAC PERU</div></div>
-          <div class="mov-right"><div class="mov-amt k">S/ 366.20</div><div class="mov-chevron">›</div></div>
+        <div class="mov-row" onclick="showT('Tottus')">
+          <div class="mov-left"><div class="mov-desc">Tottus</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 2,394.00</div><div class="mov-chevron">›</div></div>
         </div>
-        <div class="mov-dg">Lunes 29 de junio</div>
-        <div class="mov-row" onclick="showT('EN CUOTAS SODIMAC HUANCAYO')">
-          <div class="mov-left">
-            <div class="mov-desc">EN CUOTAS SODIMAC HUANCAYO</div>
-            <div class="mov-sub">Monto total S/ 1,053.89 · Cuota 1/6</div>
-          </div>
-          <div class="mov-right"><div class="mov-amt k">S/ 175.64</div><div class="mov-chevron">›</div></div>
+        <div class="mov-row" onclick="showT('Tottus')">
+          <div class="mov-left"><div class="mov-desc">Tottus</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 2,698.90</div><div class="mov-chevron">›</div></div>
         </div>
-        <div class="mov-dg">Lunes 22 de junio</div>
-        <div class="mov-row" onclick="showT('SEG SEGURA PACIFICO ESTABLECIMIENTO')">
-          <div class="mov-left"><div class="mov-desc">SEG SEGURA PACIFICO ESTABLECIMIENTO</div></div>
+        <div class="mov-row" onclick="showT('Tottus')">
+          <div class="mov-left"><div class="mov-desc">Tottus</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 89.80</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-row" onclick="showT('CMR Falabella')">
+          <div class="mov-left"><div class="mov-desc">CMR Falabella</div></div>
+          <div class="mov-right"><div class="mov-amt g sh">-S/ 2,500.00</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-row" onclick="showT('CMR Falabella')">
+          <div class="mov-left"><div class="mov-desc">CMR Falabella</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 0.10</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-dg">Miércoles 14 de octubre</div>
+        <div class="mov-row" onclick="showT('CMR Falabella')">
+          <div class="mov-left"><div class="mov-desc">CMR Falabella</div></div>
+          <div class="mov-right"><div class="mov-amt g sh">-S/ 927.23</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-dg">Lunes 12 de octubre</div>
+        <div class="mov-row" onclick="showT('Repsol')">
+          <div class="mov-left"><div class="mov-desc">Repsol</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 37.15</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-dg">Viernes 09 de octubre</div>
+        <div class="mov-row" onclick="showT('Seg Tarjeta Protegida Pacificoestablecimiento')">
+          <div class="mov-left"><div class="mov-desc">Seg Tarjeta Protegida Pacificoestablecimiento</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 14.90</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-row" onclick="showT('Mall Plaza Perú')">
+          <div class="mov-left"><div class="mov-desc">Mall Plaza Perú</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 458.17</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-dg">Jueves 08 de octubre</div>
+        <div class="mov-row" onclick="showT('Anula-seg Compra Seg Pacifico')">
+          <div class="mov-left"><div class="mov-desc">Anula-seg Compra Seg Pacifico</div></div>
+          <div class="mov-right"><div class="mov-amt g sh">-S/ 7.00</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-dg">Miércoles 07 de octubre</div>
+        <div class="mov-row" onclick="showT('Sodimac')">
+          <div class="mov-left"><div class="mov-desc">Sodimac</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 22.90</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-row" onclick="showT('Sodimac')">
+          <div class="mov-left"><div class="mov-desc">Sodimac</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 504.72</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-row" onclick="showT('Sodimac')">
+          <div class="mov-left"><div class="mov-desc">Sodimac</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 16.70</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-dg">Domingo 04 de octubre</div>
+        <div class="mov-row" onclick="showT('MegaPlaza')">
+          <div class="mov-left"><div class="mov-desc">MegaPlaza</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 178.90</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-dg">Sábado 03 de octubre</div>
+        <div class="mov-row" onclick="showT('Repsol')">
+          <div class="mov-left"><div class="mov-desc">Repsol</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 27.85</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-dg">Jueves 01 de octubre</div>
+        <div class="mov-row" onclick="showT('Repsol')">
+          <div class="mov-left"><div class="mov-desc">Repsol</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 46.44</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-dg">Lunes 28 de setiembre</div>
+        <div class="mov-row" onclick="showT('Mall Plaza Perú')">
+          <div class="mov-left"><div class="mov-desc">Mall Plaza Perú</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 298.27</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-row" onclick="showT('Sodimac')">
+          <div class="mov-left"><div class="mov-desc">Sodimac</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 59.80</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-dg">Martes 22 de setiembre</div>
+        <div class="mov-row" onclick="showT('Seg Compra Segura Pacifico Establecimiento')">
+          <div class="mov-left"><div class="mov-desc">Seg Compra Segura Pacifico Establecimiento</div></div>
           <div class="mov-right"><div class="mov-amt k">S/ 14.99</div><div class="mov-chevron">›</div></div>
         </div>
+        <div class="mov-dg">Viernes 18 de setiembre</div>
+        <div class="mov-row" onclick="showT('Repsol')">
+          <div class="mov-left"><div class="mov-desc">Repsol</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 104.61</div><div class="mov-chevron">›</div></div>
+        </div>
+        <div class="mov-dg">Lunes 29 de junio</div>
+        <div class="mov-row" onclick="showT('Sodimac')">
+          <div class="mov-left"><div class="mov-desc">Sodimac</div><div class="mov-sub">Monto total S/ 175.64 <span class="mov-sub-pencil">✏</span> Cuota 4/6</div></div>
+          <div class="mov-right"><div class="mov-amt k">S/ 175.64</div><div class="mov-chevron">›</div></div>
+        </div>
         <div class="mov-dg">Miércoles 06 de mayo</div>
-        <div class="mov-row" onclick="showT('CUOTA RAPICASH')">
-          <div class="mov-left">
-            <div class="mov-desc">CUOTA RAPICASH BANCA_INTERNET Mobile</div>
-            <div class="mov-sub">Monto total S/ 10,000.00 · Cuota 3/36</div>
-          </div>
+        <div class="mov-row" onclick="showT('CMR Falabella')">
+          <div class="mov-left"><div class="mov-desc">CMR Falabella</div><div class="mov-sub">Monto total S/ 480.00 <span class="mov-sub-pencil">✏</span> Cuota 6/36</div></div>
           <div class="mov-right"><div class="mov-amt k">S/ 480.00</div><div class="mov-chevron">›</div></div>
         </div>
+        <div style="height:24px;"></div>
+      </div>
+      <div id="pr" class="movs" style="display:none;">
+        <div style="padding:40px 16px;text-align:center;color:var(--lt);font-size:14px;">No tienes movimientos rechazados</div>
         <div style="height:24px;"></div>
       </div>
     </div>
@@ -1503,8 +1616,10 @@ function toggleS(){
 function swTab(t){
   document.getElementById('t1').classList.toggle('on',t==='m');
   document.getElementById('t2').classList.toggle('on',t==='f');
+  document.getElementById('t3').classList.toggle('on',t==='r');
   document.getElementById('pm').style.display=t==='m'?'block':'none';
   document.getElementById('pf').style.display=t==='f'?'block':'none';
+  document.getElementById('pr').style.display=t==='r'?'block':'none';
 }
 function selP(n){
   [1,2,3].forEach(i=>document.getElementById('po'+i).classList.toggle('on',i===n));
